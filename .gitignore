@@ -1,0 +1,16 @@
+
+
+# Ignore any random CSVs or standard Excel files generated locally
+*.csv
+*.xlsx
+*.xls
+
+# --- Python Pipeline Artifacts ---
+# Ignore compiled python files and cache directories
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- IDE / Editor Configurations ---
+# Ignore local Jupyter Notebook checkpoints
+.ipynb_checkpoints/
